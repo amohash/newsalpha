@@ -43,7 +43,7 @@ Python · pandas · GDELT (`gdeltdoc`) · yfinance · Google Gemini API (`gemini
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/amohash/newsalpha
 cd newsalpha
 python3 -m venv venv
 source venv/bin/activate
